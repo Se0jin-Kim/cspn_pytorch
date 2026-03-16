@@ -104,8 +104,17 @@ venv.bak/
 .mypy_cache/
 
 # others
-data/*
+data/
 *output*
-output/*
-pretrained/*
+output/
+pretrained/
+cspn_pytorch/data/
+cspn_pytorch/output/
+cspn_pytorch/pretrained/
+*.h5
+*.npy
+*.npz
+*.csv
+*.zip
+*.tar.gz
 
